@@ -1,0 +1,35 @@
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Training data, generated outputs, and model weights
+VOCdevkit/
+VOCdevkit-*/
+run/
+weight/
+weight_self-trained/
+other_images/
+*.pth
+*.pt
+*.onnx
+
+# Local logs and temporary files
+*.log
+*.tmp
+*.bak
